@@ -14,7 +14,7 @@ python -m http.server 8000
 
 Depois, abra `http://localhost:8000` no navegador.
 
-**No celular:** abra https://mahamaral-ds.github.io/level-code/ (o site é publicado pelo GitHub Pages a partir da branch `main`). No Chrome do Android ou no Safari do iPhone, use "Adicionar à tela inicial" para abrir como app.
+**No celular:** abra https://mah-amaral.github.io/level-code/ (o site é publicado pelo GitHub Pages a partir da branch `main`). No Chrome do Android ou no Safari do iPhone, use "Adicionar à tela inicial" para abrir como app.
 
 > **Primeiro acesso:** é preciso internet para baixar o Python do navegador (cerca de 10 MB). O SQLite (menos de 1 MB) é baixado na primeira lição de SQL, e o NumPy, o pandas e o matplotlib (cerca de 30 MB), no módulo 7 de Python. Depois disso, tudo fica guardado e o app abre sem internet.
 
